@@ -1,4 +1,4 @@
-<img width="1339" height="349" alt="image" src="https://github.com/user-attachments/assets/feaf8475-8028-4dbd-bd69-d8475b744837" />
+<img width="729" height="349" alt="image" src="https://github.com/user-attachments/assets/b732f131-bc27-4285-9a84-589b142f8ff4" />
 
 ## [팀 규칙](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 - 팀 문화
