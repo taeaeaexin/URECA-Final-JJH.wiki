@@ -1,4 +1,4 @@
-## 팀 규칙
+## [팀 규칙](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 - 팀 문화
 - 코딩 컨벤션
 - 깃 컨벤션
