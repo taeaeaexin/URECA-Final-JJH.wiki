@@ -19,9 +19,9 @@
 - [수행일지](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/3.-%EB%AC%B8%EC%84%9C#%EC%88%98%ED%96%89%EC%9D%BC%EC%A7%80)
 - [WBS(Jira)](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/3.-%EB%AC%B8%EC%84%9C#wbsjira)
 
-## [4. 멘토링]()
-- [강사님 피드백]()
-- [멘토님 피드백]()
+## [4. 멘토링](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/4.-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [강사님 피드백](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/4.-%EB%A9%98%ED%86%A0%EB%A7%81#%EA%B0%95%EC%82%AC%EB%8B%98-%ED%94%BC%EB%93%9C%EB%B0%B1)
+- [멘토님 피드백](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/4.-%EB%A9%98%ED%86%A0%EB%A7%81#%EB%A9%98%ED%86%A0%EB%8B%98-%ED%94%BC%EB%93%9C%EB%B0%B1)
 
-## 5. [트러블슈팅]()
-- 
+## [5. 트러블슈팅](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/5.-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85)
+- [트러블 슈팅 바로가기](https://furtive-umbrella-4fc.notion.site/s-2238f7bcc50a80fd9b21e6a69e619719?source=copy_link)
