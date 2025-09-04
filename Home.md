@@ -7,10 +7,10 @@
 - [코딩 컨벤션](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/1.-%ED%8C%80-%EA%B7%9C%EC%B9%99#%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [깃 컨벤션](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/1.-%ED%8C%80-%EA%B7%9C%EC%B9%99#%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-## 2. 기술
-- 공통 기술
-- 프론트엔드 스택
-- 백엔드 스택
+## [2. 기술](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/2.-%EA%B8%B0%EC%88%A0)
+- [공통 기술](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/2.-%EA%B8%B0%EC%88%A0#%EA%B3%B5%ED%86%B5-%EA%B8%B0%EC%88%A0)
+- [프론트엔드 스택](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/2.-%EA%B8%B0%EC%88%A0#%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%8A%A4%ED%83%9D)
+- [백엔드 스택](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/2.-%EA%B8%B0%EC%88%A0#%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%83%9D)
 
 ## 3. 문서
 - 요구사항 명세서
