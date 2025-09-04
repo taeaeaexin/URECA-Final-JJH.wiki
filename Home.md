@@ -12,16 +12,16 @@
 - [프론트엔드 스택](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/2.-%EA%B8%B0%EC%88%A0#%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%8A%A4%ED%83%9D)
 - [백엔드 스택](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/2.-%EA%B8%B0%EC%88%A0#%EB%B0%B1%EC%97%94%EB%93%9C-%EC%8A%A4%ED%83%9D)
 
-## 3. 문서
-- 요구사항 명세서
-- API 명세서
-- 기획안
-- 수행일지
-- WBS(Jira)
+## [3. 문서](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/3.-%EB%AC%B8%EC%84%9C/_edit)
+- [요구사항 명세서](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/3.-%EB%AC%B8%EC%84%9C#%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C)
+- [API 명세서](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/3.-%EB%AC%B8%EC%84%9C#api-%EB%AA%85%EC%84%B8%EC%84%9C)
+- [기획안](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/3.-%EB%AC%B8%EC%84%9C#%EA%B8%B0%ED%9A%8D%EC%95%88)
+- [수행일지](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/3.-%EB%AC%B8%EC%84%9C#%EC%88%98%ED%96%89%EC%9D%BC%EC%A7%80)
+- [WBS(Jira)](https://github.com/taeaeaexin/URECA-Final-JJH/wiki/3.-%EB%AC%B8%EC%84%9C#wbsjira)
 
-## 4. 멘토링
-- 강사님 피드백
-- 멘토님 피드백
+## [4. 멘토링]()
+- [강사님 피드백]()
+- [멘토님 피드백]()
 
-## 5. 트러블슈팅
+## 5. [트러블슈팅]()
 - 
